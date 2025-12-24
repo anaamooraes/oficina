@@ -5,3 +5,5 @@ class Cliente:
     self.telefone = telefone
     self.endereco = endereco
     
+  def exibir_dados():
+    pass
